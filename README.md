@@ -9,7 +9,7 @@
 
 ---  
  
-## Table of Contents ⛓️
+## ***Table of Contents ⛓️***
 
 - [Overview](#overview)
 - [Problem Statement](#problem-statement)
@@ -30,13 +30,13 @@
 
 ---
 
-## Overview
+## ***Overview***
 
 A comprehensive geospatial analysis of the Cognifyz restaurant dataset using coordinate, city, and locality data. The project maps the global distribution of restaurants, identifies geographic density hotspots, and uncovers city-level patterns across ratings, pricing tiers, cuisine popularity, and online delivery adoption — surfacing actionable market insights from spatial data.
 
 ---
 
-## Problem Statement
+## ***Problem Statement***
 
 Restaurant aggregation platforms depend on clear visibility into where restaurants concentrate, which cities outperform on quality, which cuisines dominate by region, and how pricing varies geographically. These questions are essential inputs for platform expansion strategy, market entry decisions, and competitive positioning analysis.
 
