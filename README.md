@@ -42,13 +42,13 @@ Restaurant aggregation platforms depend on clear visibility into where restauran
 
 ---
 
-## Objective
+## ***Objective***
 
 Produce a structured suite of eight geospatial and city-level visualizations that expose distribution patterns, concentration hotspots, cuisine composition trends, price-tier variation, and the relationship between online delivery availability and average restaurant rating — synthesized into business-ready insights.
 
 ---
 
-## Technologies Used
+## ***Technologies Used***
 
 | Category | Tool |
 |----------|------|
