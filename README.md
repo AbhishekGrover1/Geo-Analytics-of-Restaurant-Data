@@ -111,11 +111,11 @@ This task focuses on **Exploratory Data Analysis (EDA)** and **Geospatial Visual
 
 ---
 
-## Results
+## ***Results***
 
 The analysis surfaces distinct patterns across geography, city performance, pricing, cuisine, and service adoption.
 
-### Geographic Distribution
+### ***Geographic Distribution***
 
 | Region | Restaurant Count | Notes |
 |--------|-----------------|-------|
@@ -123,7 +123,7 @@ The analysis surfaces distinct patterns across geography, city performance, pric
 | Southeast Asia | ~400 | Philippines · Indonesia |
 | International | ~400 | UAE · South Africa · New Zealand · United Kingdom |
 
-### City-Level Statistics · Top 5 by Volume
+### ***City-Level Statistics · Top 5 by Volume***
 
 | City | Restaurant Count | Avg Rating |
 |------|-----------------|------------|
@@ -135,11 +135,11 @@ The analysis surfaces distinct patterns across geography, city performance, pric
 
 **Key Insight:** Smaller cities substantially outperform high-volume metros on average rating. Lucknow records an average of 4.20 and Guwahati 4.19 — far above New Delhi's 2.44. This inversion signals an underserved, high-quality tier-2 market.
 
-### Price Distribution
+### ***Price Distribution***
 
 Gurgaon is the most expensive city in the dataset, averaging ₹714 per two — consistent with its premium business-district positioning. Price Range 1 (budget) dominates across all cities, reflecting the dataset's predominantly India-based composition.
 
-### Cuisine Landscape
+### ***Cuisine Landscape***
 
 | Rank | Cuisine | Approx. Count |
 |------|---------|---------------|
@@ -149,13 +149,13 @@ Gurgaon is the most expensive city in the dataset, averaging ₹714 per two — 
 | 4 | Mughlai | 400+ |
 | 5 | South Indian | 300+ |
 
-### Online Delivery Effect
+### ***Online Delivery Effect***
 
 Cities with high delivery penetration — New Delhi and Gurgaon — show that delivery-enabled restaurants maintain slightly higher average ratings than non-delivery counterparts. This suggests that established, operationally mature restaurants are disproportionately adopting delivery infrastructure, not that delivery itself drives ratings.
 
 ---
 
-## Visualizations
+## ***Visualizations***
 
 | File | Description |
 |------|-------------|
@@ -170,7 +170,7 @@ Cities with high delivery penetration — New Delhi and Gurgaon — show that de
 
 ---
 
-## Business Insights
+## ***Business Insights***
 
 | Insight | Detail |
 |---------|--------|
@@ -182,7 +182,7 @@ Cities with high delivery penetration — New Delhi and Gurgaon — show that de
 
 ---
 
-## Folder Structure
+## ***Folder Structure***
 
 ```
 Task-3/
@@ -206,7 +206,7 @@ Task-3/
 
 ---
 
-## Installation
+## ***Installation***
 
 ```bash
 cd Task-3
@@ -215,7 +215,7 @@ pip install -r ../requirements.txt
 
 ---
 
-## Usage
+## ***Usage***
 
 **Execute the script:**
 
@@ -233,7 +233,7 @@ jupyter notebook notebook.ipynb
 
 ---
 
-## Future Improvements
+## ***Future Improvements***
 
 - Integrate Folium or Plotly `scatter_mapbox` for interactive, clickable maps
 - Extend analysis to neighbourhood level using the locality column
@@ -243,7 +243,7 @@ jupyter notebook notebook.ipynb
 
 ---
 
-## Author
+## ***Author***
 
 **Abhishek** · Ref: CTI/A1/C358755
 BCA · Amity University Online, Noida
